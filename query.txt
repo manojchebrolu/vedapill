@@ -1,0 +1,3 @@
+SELECT *
+FROM medicines
+WHERE CURRENT_DATE BETWEEN startDate AND endDate;
